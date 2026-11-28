@@ -1,6 +1,3 @@
-const { createClient } = supabase;
-const db = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
-
 // Convert a database row (snake_case) into the shape the page uses (camelCase)
 function toOpportunity(row) {
   return {
